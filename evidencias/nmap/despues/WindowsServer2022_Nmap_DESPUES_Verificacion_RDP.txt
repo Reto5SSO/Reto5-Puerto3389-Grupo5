@@ -1,0 +1,10 @@
+# Nmap 7.99 scan initiated Tue Dec  1 01:47:21 2026 as: /usr/lib/nmap/nmap -sV -p 3389 -oN despues_dc01_rdp.txt 10.10.3.10
+Nmap scan report for 10.10.3.10
+Host is up (0.00032s latency).
+
+PORT     STATE    SERVICE       VERSION
+3389/tcp filtered ms-wbt-server
+MAC Address: 00:0C:29:00:FF:E6 (VMware)
+
+Service detection performed. Please report any incorrect results at https://nmap.org/submit/ .
+# Nmap done at Tue Dec  1 01:47:21 2026 -- 1 IP address (1 host up) scanned in 0.62 seconds

@@ -1,0 +1,8 @@
+logingracetime 30
+maxauthtries 3
+permitrootlogin no
+pubkeyauthentication yes
+passwordauthentication no
+kbdinteractiveauthentication no
+maxstartups 10:30:60
+persourcemaxstartups none

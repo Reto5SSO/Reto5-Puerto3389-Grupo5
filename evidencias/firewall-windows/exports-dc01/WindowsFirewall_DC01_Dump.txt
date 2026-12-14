@@ -1,0 +1,12 @@
+﻿
+El comando 'netsh advfirewall dump' no está implementado en esta versión
+de Windows. En su lugar, usa el comando 'netsh advfirewall export' para escribir
+la configuración actual de Firewall de Windows Defender con seguridad avanzada del
+almacén de directivas actual a un archivo en el disco. Luego podrás usar 'netsh
+advfirewall import' para leer el archivo y cargarlo en otro almacén
+de directivas, como un objeto de directiva de grupo o el almacén de directivas actual en
+otro equipo. Para establecer el almacén de directivas actual, usa el comando 'netsh
+advfirewall set store'.
+Para obtener más información acerca de los comandos en el contexto de netsh advfirewall,
+consulta el tema sobre comandos Netsh para Firewall de Windows Defender con seguridad avanzada en
+https://go.microsoft.com/fwlink/?linkid=111237 (puede estar en inglés).

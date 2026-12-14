@@ -1,0 +1,62 @@
+[
+    {
+        "Name": "reto5_backend",
+        "Id": "3684c717e2337be262076cf767aa719ae8b6c124f8dbe3047be4c7206d2bd39a",
+        "Created": "2026-12-01T19:52:07.659921366Z",
+        "Scope": "local",
+        "Driver": "bridge",
+        "EnableIPv4": true,
+        "EnableIPv6": false,
+        "IPAM": {
+            "Driver": "default",
+            "Options": null,
+            "Config": [
+                {
+                    "Subnet": "172.20.0.0/16",
+                    "IPRange": "",
+                    "Gateway": "172.20.0.1"
+                }
+            ]
+        },
+        "Internal": true,
+        "Attachable": false,
+        "Ingress": false,
+        "ConfigFrom": {
+            "Network": ""
+        },
+        "ConfigOnly": false,
+        "Options": {},
+        "Labels": {
+            "com.docker.compose.config-hash": "79d208adde10d29965956660766a9bfd50ea8f6dae8e3b582276c66e1532096f",
+            "com.docker.compose.network": "backend",
+            "com.docker.compose.project": "reto5",
+            "com.docker.compose.version": "2.40.3"
+        },
+        "Containers": {
+            "0bf4f09359bca176bd356cec25c7e05891739f3ea57b1fc78b0337d4f86faa80": {
+                "Name": "reto5-app-1",
+                "EndpointID": "c7f0a3859b01541f037cd08cff38fb2792cbc2085deac6ad9ccfd97e214d51b7",
+                "MacAddress": "72:6d:aa:73:61:96",
+                "IPv4Address": "172.20.0.3/16",
+                "IPv6Address": ""
+            },
+            "a8a5effc310decfcedb36c19763827274b477d586b4dbac1479e9291406834b6": {
+                "Name": "reto5-db-1",
+                "EndpointID": "9de616d0e8a4518b39ede23ab4cc2c557207644fa225b6aa71edfb2b5ce7e9e2",
+                "MacAddress": "4a:ff:a6:6d:52:43",
+                "IPv4Address": "172.20.0.2/16",
+                "IPv6Address": ""
+            }
+        },
+        "Status": {
+            "IPAM": {
+                "Subnets": {
+                    "172.20.0.0/16": {
+                        "IPsInUse": 5,
+                        "DynamicIPsAvailable": 65531
+                    }
+                }
+            }
+        }
+    }
+]

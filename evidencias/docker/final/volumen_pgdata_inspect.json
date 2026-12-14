@@ -1,0 +1,16 @@
+[
+    {
+        "CreatedAt": "2026-12-01T04:29:54Z",
+        "Driver": "local",
+        "Labels": {
+            "com.docker.compose.config-hash": "16b7e04dbe5a2f2132c806dc959f0eb60439cedd6d847628ebc2aa0c768db23a",
+            "com.docker.compose.project": "reto5",
+            "com.docker.compose.version": "2.40.3",
+            "com.docker.compose.volume": "pgdata"
+        },
+        "Mountpoint": "/var/lib/docker/volumes/reto5_pgdata/_data",
+        "Name": "reto5_pgdata",
+        "Options": null,
+        "Scope": "local"
+    }
+]

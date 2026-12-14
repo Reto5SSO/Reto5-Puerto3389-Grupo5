@@ -1,0 +1,11 @@
+# Nmap 7.99 scan initiated Tue Dec  1 01:50:20 2026 as: /usr/lib/nmap/nmap -p 5985,47001,3389 -oN despues_dc01_winrm.txt 10.10.3.10
+Nmap scan report for 10.10.3.10
+Host is up (0.00046s latency).
+
+PORT      STATE    SERVICE
+3389/tcp  filtered ms-wbt-server
+5985/tcp  filtered wsman
+47001/tcp filtered winrm
+MAC Address: 00:0C:29:00:FF:E6 (VMware)
+
+# Nmap done at Tue Dec  1 01:50:21 2026 -- 1 IP address (1 host up) scanned in 1.42 seconds

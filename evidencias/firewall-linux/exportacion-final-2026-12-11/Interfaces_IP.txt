@@ -1,0 +1,11 @@
+lo               UNKNOWN        127.0.0.1/8 ::1/128 
+ens33            UP             10.10.3.20/24 fe80::20c:29ff:fec2:ff6b/64 
+ens37            UP             192.168.52.132/24 metric 100 fe80::20c:29ff:fec2:ff75/64 
+br-11df67122280  UP             172.19.0.1/16 fe80::3054:31ff:fe7b:8271/64 
+br-3684c717e233  UP             172.20.0.1/16 fe80::acf4:beff:fee7:a718/64 
+docker0          DOWN           172.17.0.1/16 
+br-c244716b2453  DOWN           172.18.0.1/16 
+veth14a9417@if2  UP             fe80::8d7:41ff:fe32:409e/64 
+vethe6aa970@if2  UP             fe80::1c4c:43ff:fed4:aca0/64 
+veth483251f@if2  UP             fe80::c8b5:78ff:fe4f:aceb/64 
+veth67e5048@if3  UP             fe80::f42c:fbff:fec7:46bc/64 

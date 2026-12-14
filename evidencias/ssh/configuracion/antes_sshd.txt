@@ -1,0 +1,7 @@
+logingracetime 120
+maxauthtries 6
+permitrootlogin without-password
+pubkeyauthentication yes
+passwordauthentication yes
+maxstartups 10:30:100
+persourcemaxstartups none

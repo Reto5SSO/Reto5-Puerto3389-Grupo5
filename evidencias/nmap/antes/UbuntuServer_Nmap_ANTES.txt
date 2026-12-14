@@ -1,0 +1,43 @@
+# Nmap 7.99 scan initiated Tue Dec  1 23:09:51 2026 as: /usr/lib/nmap/nmap -sV -sC -p- -oN antes_ubuntu.txt 10.10.3.20
+Nmap scan report for 10.10.3.20
+Host is up (0.00080s latency).
+Not shown: 65532 closed tcp ports (reset)
+PORT     STATE SERVICE    VERSION
+22/tcp   open  ssh        OpenSSH 9.6p1 Ubuntu 3ubuntu13.20 (Ubuntu Linux; protocol 2.0)
+| ssh-hostkey: 
+|   256 52:75:49:de:9d:a8:66:4c:69:d0:ac:4e:46:91:65:90 (ECDSA)
+|_  256 2c:e6:d9:32:6d:3a:f0:df:22:72:7d:80:b1:27:42:02 (ED25519)
+80/tcp   open  http       nginx 1.27.5
+|_http-title: Welcome to nginx!
+|_http-server-header: nginx/1.27.5
+5432/tcp open  postgresql PostgreSQL DB
+| fingerprint-strings: 
+|   Kerberos: 
+|     SFATAL
+|     VFATAL
+|     C0A000
+|     Munsupported frontend protocol 27265.28208: server supports 3.0 to 3.0
+|     Fpostmaster.c
+|     L2167
+|     RProcessStartupPacket
+|   SMBProgNeg: 
+|     SFATAL
+|     VFATAL
+|     C0A000
+|     Munsupported frontend protocol 65363.19778: server supports 3.0 to 3.0
+|     Fpostmaster.c
+|     L2167
+|_    RProcessStartupPacket
+1 service unrecognized despite returning data. If you know the service/version, please submit the following fingerprint at https://nmap.org/cgi-bin/submit.cgi?new-service :
+SF-Port5432-TCP:V=7.99%I=7%D=12/1%Time=6B0F9A19%P=x86_64-pc-linux-gnu%r(SM
+SF:BProgNeg,8C,"E\0\0\0\x8bSFATAL\0VFATAL\0C0A000\0Munsupported\x20fronten
+SF:d\x20protocol\x2065363\.19778:\x20server\x20supports\x203\.0\x20to\x203
+SF:\.0\0Fpostmaster\.c\0L2167\0RProcessStartupPacket\0\0")%r(Kerberos,8C,"
+SF:E\0\0\0\x8bSFATAL\0VFATAL\0C0A000\0Munsupported\x20frontend\x20protocol
+SF:\x2027265\.28208:\x20server\x20supports\x203\.0\x20to\x203\.0\0Fpostmas
+SF:ter\.c\0L2167\0RProcessStartupPacket\0\0");
+MAC Address: 00:0C:29:C2:FF:6B (VMware)
+Service Info: OS: Linux; CPE: cpe:/o:linux:linux_kernel
+
+Service detection performed. Please report any incorrect results at https://nmap.org/submit/ .
+# Nmap done at Tue Dec  1 23:10:01 2026 -- 1 IP address (1 host up) scanned in 10.12 seconds

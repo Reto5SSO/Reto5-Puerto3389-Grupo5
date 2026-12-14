@@ -1,0 +1,137 @@
+IPV4 (raw):
+Chain INPUT (policy ACCEPT 0 packets, 0 bytes)
+    pkts      bytes target     prot opt in     out     source               destination         
+
+Chain FORWARD (policy DROP 0 packets, 0 bytes)
+    pkts      bytes target     prot opt in     out     source               destination         
+       0        0 DOCKER-USER  0    --  *      *       0.0.0.0/0            0.0.0.0/0           
+       0        0 DOCKER-FORWARD  0    --  *      *       0.0.0.0/0            0.0.0.0/0           
+
+Chain OUTPUT (policy ACCEPT 0 packets, 0 bytes)
+    pkts      bytes target     prot opt in     out     source               destination         
+
+Chain DOCKER (2 references)
+    pkts      bytes target     prot opt in     out     source               destination         
+       0        0 ACCEPT     6    --  !br-c244716b2453 br-c244716b2453  0.0.0.0/0            172.18.0.3           tcp dpt:5432
+       0        0 ACCEPT     6    --  !br-c244716b2453 br-c244716b2453  0.0.0.0/0            172.18.0.2           tcp dpt:80
+       0        0 DROP       0    --  !br-c244716b2453 br-c244716b2453  0.0.0.0/0            0.0.0.0/0           
+       0        0 DROP       0    --  !docker0 docker0  0.0.0.0/0            0.0.0.0/0           
+
+Chain DOCKER-BRIDGE (1 references)
+    pkts      bytes target     prot opt in     out     source               destination         
+       0        0 DOCKER     0    --  *      br-c244716b2453  0.0.0.0/0            0.0.0.0/0           
+       0        0 DOCKER     0    --  *      docker0  0.0.0.0/0            0.0.0.0/0           
+
+Chain DOCKER-CT (1 references)
+    pkts      bytes target     prot opt in     out     source               destination         
+       0        0 ACCEPT     0    --  *      br-c244716b2453  0.0.0.0/0            0.0.0.0/0            ctstate RELATED,ESTABLISHED
+       0        0 ACCEPT     0    --  *      docker0  0.0.0.0/0            0.0.0.0/0            ctstate RELATED,ESTABLISHED
+
+Chain DOCKER-FORWARD (1 references)
+    pkts      bytes target     prot opt in     out     source               destination         
+       0        0 DOCKER-CT  0    --  *      *       0.0.0.0/0            0.0.0.0/0           
+       0        0 DOCKER-INTERNAL  0    --  *      *       0.0.0.0/0            0.0.0.0/0           
+       0        0 DOCKER-BRIDGE  0    --  *      *       0.0.0.0/0            0.0.0.0/0           
+       0        0 ACCEPT     0    --  br-c244716b2453 *       0.0.0.0/0            0.0.0.0/0           
+       0        0 ACCEPT     0    --  docker0 *       0.0.0.0/0            0.0.0.0/0           
+
+Chain DOCKER-INTERNAL (1 references)
+    pkts      bytes target     prot opt in     out     source               destination         
+
+Chain DOCKER-USER (1 references)
+    pkts      bytes target     prot opt in     out     source               destination         
+Chain PREROUTING (policy ACCEPT 1 packets, 60 bytes)
+    pkts      bytes target     prot opt in     out     source               destination         
+       1       60 DOCKER     0    --  *      *       0.0.0.0/0            0.0.0.0/0            ADDRTYPE match dst-type LOCAL
+
+Chain INPUT (policy ACCEPT 0 packets, 0 bytes)
+    pkts      bytes target     prot opt in     out     source               destination         
+
+Chain OUTPUT (policy ACCEPT 274 packets, 19284 bytes)
+    pkts      bytes target     prot opt in     out     source               destination         
+       0        0 DOCKER     0    --  *      *       0.0.0.0/0           !127.0.0.0/8          ADDRTYPE match dst-type LOCAL
+
+Chain POSTROUTING (policy ACCEPT 274 packets, 19284 bytes)
+    pkts      bytes target     prot opt in     out     source               destination         
+       0        0 MASQUERADE  0    --  *      !docker0  172.17.0.0/16        0.0.0.0/0           
+       0        0 MASQUERADE  0    --  *      !br-c244716b2453  172.18.0.0/16        0.0.0.0/0           
+
+Chain DOCKER (2 references)
+    pkts      bytes target     prot opt in     out     source               destination         
+       0        0 DNAT       6    --  !br-c244716b2453 *       0.0.0.0/0            0.0.0.0/0            tcp dpt:80 to:172.18.0.2:80
+       0        0 DNAT       6    --  !br-c244716b2453 *       0.0.0.0/0            0.0.0.0/0            tcp dpt:5432 to:172.18.0.3:5432
+Chain PREROUTING (policy ACCEPT 0 packets, 0 bytes)
+    pkts      bytes target     prot opt in     out     source               destination         
+
+Chain INPUT (policy ACCEPT 0 packets, 0 bytes)
+    pkts      bytes target     prot opt in     out     source               destination         
+
+Chain FORWARD (policy ACCEPT 0 packets, 0 bytes)
+    pkts      bytes target     prot opt in     out     source               destination         
+
+Chain OUTPUT (policy ACCEPT 0 packets, 0 bytes)
+    pkts      bytes target     prot opt in     out     source               destination         
+
+Chain POSTROUTING (policy ACCEPT 0 packets, 0 bytes)
+    pkts      bytes target     prot opt in     out     source               destination         
+Chain PREROUTING (policy ACCEPT 3779 packets, 299293 bytes)
+    pkts      bytes target     prot opt in     out     source               destination         
+       0        0 DROP       0    --  !br-c244716b2453 *       0.0.0.0/0            172.18.0.2          
+       0        0 DROP       0    --  !br-c244716b2453 *       0.0.0.0/0            172.18.0.3          
+
+Chain OUTPUT (policy ACCEPT 0 packets, 0 bytes)
+    pkts      bytes target     prot opt in     out     source               destination         
+
+
+IPV6:
+Chain INPUT (policy ACCEPT 0 packets, 0 bytes)
+    pkts      bytes target     prot opt in     out     source               destination         
+
+Chain FORWARD (policy ACCEPT 0 packets, 0 bytes)
+    pkts      bytes target     prot opt in     out     source               destination         
+       0        0 DOCKER-USER  0    --  *      *       ::/0                 ::/0                
+       0        0 DOCKER-FORWARD  0    --  *      *       ::/0                 ::/0                
+
+Chain OUTPUT (policy ACCEPT 0 packets, 0 bytes)
+    pkts      bytes target     prot opt in     out     source               destination         
+
+Chain DOCKER (0 references)
+    pkts      bytes target     prot opt in     out     source               destination         
+
+Chain DOCKER-BRIDGE (1 references)
+    pkts      bytes target     prot opt in     out     source               destination         
+
+Chain DOCKER-CT (1 references)
+    pkts      bytes target     prot opt in     out     source               destination         
+
+Chain DOCKER-FORWARD (1 references)
+    pkts      bytes target     prot opt in     out     source               destination         
+       0        0 DOCKER-CT  0    --  *      *       ::/0                 ::/0                
+       0        0 DOCKER-INTERNAL  0    --  *      *       ::/0                 ::/0                
+       0        0 DOCKER-BRIDGE  0    --  *      *       ::/0                 ::/0                
+
+Chain DOCKER-INTERNAL (1 references)
+    pkts      bytes target     prot opt in     out     source               destination         
+
+Chain DOCKER-USER (1 references)
+    pkts      bytes target     prot opt in     out     source               destination         
+Chain PREROUTING (policy ACCEPT 0 packets, 0 bytes)
+    pkts      bytes target     prot opt in     out     source               destination         
+
+Chain INPUT (policy ACCEPT 0 packets, 0 bytes)
+    pkts      bytes target     prot opt in     out     source               destination         
+
+Chain FORWARD (policy ACCEPT 0 packets, 0 bytes)
+    pkts      bytes target     prot opt in     out     source               destination         
+
+Chain OUTPUT (policy ACCEPT 0 packets, 0 bytes)
+    pkts      bytes target     prot opt in     out     source               destination         
+
+Chain POSTROUTING (policy ACCEPT 0 packets, 0 bytes)
+    pkts      bytes target     prot opt in     out     source               destination         
+Chain PREROUTING (policy ACCEPT 0 packets, 0 bytes)
+    pkts      bytes target     prot opt in     out     source               destination         
+
+Chain OUTPUT (policy ACCEPT 0 packets, 0 bytes)
+    pkts      bytes target     prot opt in     out     source               destination         
+

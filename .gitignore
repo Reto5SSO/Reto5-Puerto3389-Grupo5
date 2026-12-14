@@ -1,0 +1,36 @@
+# --- Secretos y credenciales ---
+.env
+.env.*
+!.env.example
+*.pem
+*.key
+id_rsa*
+id_ed25519*
+id_ecdsa*
+!*.pub
+
+# --- Respaldos sensibles de bases de datos ---
+*.sql
+*.sql.gz
+*.dump
+
+# --- Paquetes completos (evitan publicar por accidente respaldos o duplicados) ---
+*.zip
+
+# --- Temporales del sistema y del editor ---
+*.tmp
+*.swp
+*~
+~$*
+.DS_Store
+Thumbs.db
+
+# --- Salidas locales de los scripts (contienen IP, reglas y rutas internas) ---
+# Copie a evidencias/ solo lo que decida publicar, tras revisarlo.
+/scripts/evidencia_exposure/
+/scripts/auditoria_windows_*/
+/scripts/Auditoria_Linux_*/
+/scripts/Auditoria_Windows_*/
+/scripts/complementarios/Auditoria_Windows_*/
+
+# Las capturas e imágenes de evidencia (.png, .jpg, .jpeg) SÍ se versionan.

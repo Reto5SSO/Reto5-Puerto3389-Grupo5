@@ -1,0 +1,6 @@
+clientaliveinterval 0
+clientalivecountmax 3
+permitrootlogin without-password
+passwordauthentication yes
+maxstartups 10:30:100
+persourcemaxstartups none

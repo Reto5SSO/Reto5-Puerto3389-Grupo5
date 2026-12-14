@@ -1,0 +1,4 @@
+clientaliveinterval 0
+clientalivecountmax 3
+permitrootlogin without-password
+passwordauthentication yes

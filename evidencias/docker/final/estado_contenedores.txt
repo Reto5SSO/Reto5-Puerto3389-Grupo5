@@ -1,0 +1,4 @@
+NAME            IMAGE                COMMAND                  SERVICE   CREATED          STATUS          PORTS
+reto5-app-1     reto5-app            "gunicorn --bind 0.0…"   app       2 minutes ago    Up 2 minutes    5000/tcp
+reto5-db-1      postgres:16-alpine   "docker-entrypoint.s…"   db        2 minutes ago    Up 2 minutes    5432/tcp
+reto5-proxy-1   nginx:1.27-alpine    "/docker-entrypoint.…"   proxy     12 minutes ago   Up 12 minutes   0.0.0.0:80->80/tcp, [::]:80->80/tcp

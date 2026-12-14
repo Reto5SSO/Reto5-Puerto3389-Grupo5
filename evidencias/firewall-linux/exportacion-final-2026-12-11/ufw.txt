@@ -1,0 +1,13 @@
+Status: active
+Logging: on (low)
+Default: deny (incoming), allow (outgoing), deny (routed)
+New profiles: skip
+
+To                         Action      From
+--                         ------      ----
+10.10.3.20 22/tcp on ens33 ALLOW IN    10.10.4.0/24              
+10.10.3.20 80/tcp on ens33 ALLOW IN    10.10.4.0/24              
+10.10.3.20 80/tcp on ens33 ALLOW IN    10.10.2.0/24              
+
+Anywhere on ens37          ALLOW FWD   10.10.3.10 on ens33       
+

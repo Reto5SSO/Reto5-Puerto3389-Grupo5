@@ -1,0 +1,32 @@
+RETO 5 - RESULTADOS DE AUDITORIA ANTES Y DESPUES
+
+1. CONFIGURACION SSH INICIAL
+Archivo: antes_sshd.txt
+- LoginGraceTime: 120
+- MaxAuthTries: 6
+- PermitRootLogin: without-password
+- PubkeyAuthentication: yes
+- PasswordAuthentication: yes
+- MaxStartups: 10:30:100
+
+2. CONFIGURACION SSH ENDURECIDA
+Archivo: sshd_config_endurecido.conf
+- LoginGraceTime: 30
+- MaxAuthTries: 3
+- PermitRootLogin: no
+- PubkeyAuthentication: yes
+- PasswordAuthentication: no
+- MaxStartups: 10:30:60
+- AllowGroups: sshusers
+- ClientAliveInterval: 300
+
+3. RESULTADOS POSTERIORES
+- Nmap desde Kali: nmap_despues_kali.txt
+- ssh-audit desde Kali: ssh_audit_despues.txt
+- Puerto 22/tcp: abierto
+- Puerto 80/tcp: abierto
+- Puerto 5432/tcp: no expuesto en el escaneo
+
+4. LIMITACIONES
+No se conservaron los resultados originales de Nmap ni ssh-audit.
+No se presentan resultados iniciales inventados.
