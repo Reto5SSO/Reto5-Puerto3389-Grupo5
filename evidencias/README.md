@@ -52,11 +52,9 @@ Las figuras 2 a 6 del informe corresponden a las capturas de la tabla siguiente 
 | [`docker/Docker_redes_tabla_completa_sin_cuenta.png`](capturas/docker/Docker_redes_tabla_completa_sin_cuenta.png) | Inventario de redes Docker (Fig. 5) |
 | [`docker/Docker_redes_tabla_completa_recortado.png`](capturas/docker/Docker_redes_tabla_completa_recortado.png), [`docker/Docker_redes_recortado.png`](capturas/docker/Docker_redes_recortado.png) | Versiones recortadas del inventario de redes (contenido distinto entre sí) |
 | [`laboratorio/SRV-LNX01_snapshots_recortado.png`](capturas/laboratorio/SRV-LNX01_snapshots_recortado.png) | Instantáneas de SRV-LNX01 (Fig. 6) |
-| [`laboratorio/Checklist_pendientes_Reto5.png`](capturas/laboratorio/Checklist_pendientes_Reto5.png) | Lista de trabajo del equipo (no es evidencia de cumplimiento) |
 
 Reporte de comprobaciones Docker del 13-dic-2026: [`docker/final/reporte_comprobaciones_2026-12-13.txt`](docker/final/reporte_comprobaciones_2026-12-13.txt).
 
-Notas previas sobre las capturas: [`capturas/notas-previas/`](capturas/notas-previas/).
 
 ## Qué cambió respecto a los archivos originales
 

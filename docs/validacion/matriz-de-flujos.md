@@ -1,6 +1,6 @@
 # Matriz de flujos de red
 
-La matriz oficial del equipo es el documento Word [`ENTREGABLES/Matriz_Definitiva_Flujos_Reto5_Puerto3389_FINAL.docx`](../../ENTREGABLES/Matriz_Definitiva_Flujos_Reto5_Puerto3389_FINAL.docx). Contiene 24 flujos con origen, destino, interfaz, justificación, control asociado y evidencia. Esta página resume sus identificadores para consulta rápida; no la sustituye. La matriz se **corrigió** para reflejar la topología real (ATK01 en VMnet2 y, de forma temporal, en VMnet3; tránsito por el host anfitrión) y para presentar la administración vía SRV-LNX01 como diseño objetivo; la versión anterior se conserva en [`ENTREGABLES/referencias/`](../../ENTREGABLES/referencias/).
+La matriz oficial del equipo es el documento Word [ENTREGABLES/Matriz_Definitiva_Flujos_Reto5_Puerto3389_FINAL.docx](../../ENTREGABLES/Matriz_Definitiva_Flujos_Reto5_Puerto3389_FINAL.docx). Contiene 24 flujos con origen, destino, interfaz, justificación, control asociado y evidencia. Esta página resume sus identificadores para consulta rápida; no la sustituye. La topología de trabajo sitúa ATK01 en VMnet2 (red de usuarios), jump01 en VMnet4 (red de administración), y SRV-LNX01 y DC01 en VMnet3 (red de servidores). Los flujos administrativos documentados y validados utilizan SSH con llave hacia SRV-LNX01 y RDP hacia DC01 mediante jump01. El proxy alojado en SRV-LNX01 es una vía contemplada en el diseño y no debe confundirse con esos mecanismos ya validados.
 
 ## Leyenda de estados (según la matriz)
 
@@ -17,7 +17,7 @@ La matriz oficial del equipo es el documento Word [`ENTREGABLES/Matriz_Definitiv
 | FL-01 | JUMP01 → DC01 | TCP 3389 (RDP) | ALLOW | IMPLEMENTADO | VALIDADO |
 | FL-02 | Cliente autorizado (llave) → SRV-LNX01 | TCP 22 (SSH) | ALLOW | IMPLEMENTADO | VALIDADO |
 | FL-03 | tecnico@srvlnx01 → SRV-LNX01 | TCP 22 (SSH) | ALLOW | IMPLEMENTADO | VALIDADO |
-| FL-04 | ATK01 (kali@kali, 10.10.3.30) → SRV-LNX01 | TCP 22 (SSH) | ALLOW | IMPLEMENTADO | VALIDADO |
+| FL-04 | ATK01 (kali@kali) → SRV-LNX01 | TCP 22 (SSH) | ALLOW | IMPLEMENTADO | VALIDADO |
 | FL-05 | ATK01 → DC01 | TCP 3389 (RDP) | DENY | IMPLEMENTADO | OBSERVADO |
 | FL-06 | ATK01 → DC01 | TCP 5985/5986 (WinRM) | DENY | IMPLEMENTADO | OBSERVADO |
 | FL-07 | ATK01 → DC01 | TCP 135/445/dinámicos (Spooler) | DENY | IMPLEMENTADO | VALIDADO |

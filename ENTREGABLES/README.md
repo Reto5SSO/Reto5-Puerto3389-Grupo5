@@ -15,15 +15,6 @@ Documentos oficiales del Reto 5 · Grupo 5 (Quantum Wolves) · ContactoPanamá B
 | [`reto-5-puerto-3389.pptx`](reto-5-puerto-3389.pptx) | Presentación |
 
 ## Corrección de la matriz
-
-Se corrigió la matriz para que coincida con la topología real: **ATK01** pertenece a VMnet2 y se conectó temporalmente a VMnet3 (`10.10.3.30`) para las auditorías; el **tránsito** entre administración y servidores lo realiza el host anfitrión; y el enrutamiento por SRV-LNX01 con un adaptador adicional queda como **diseño objetivo (mejora pendiente)**. La versión original está en [`referencias/`](referencias/).
-
-## Referencias
-
-| Archivo | Nota |
-| --- | --- |
-| [`referencias/Matriz_Definitiva_Flujos_Reto5_Puerto3389_ORIGINAL_sin_corregir.docx`](referencias/Matriz_Definitiva_Flujos_Reto5_Puerto3389_ORIGINAL_sin_corregir.docx) | Matriz tal como estaba antes de la corrección |
-| [`referencias/Informe_de_Avance_Reto5_original.docx`](referencias/Informe_de_Avance_Reto5_original.docx) | Informe de avance original; su contenido difiere del `Reto5_Informe_de_Avance (1).docx` |
-| [`referencias/Indice_Inventario_Proyecto_Final_SSO.docx`](referencias/Indice_Inventario_Proyecto_Final_SSO.docx) | Índice del paquete local previo a esta reorganización (rutas antiguas) |
+La matriz oficial refleja la topología de trabajo del laboratorio: **ATK01** pertenece a VMnet2 (red de usuarios), **jump01** a VMnet4 (red de administración), mientras que **SRV-LNX01** y **DC01** permanecen en VMnet3 (red de servidores). Los flujos administrativos documentados y validados utilizan SSH con llave hacia SRV-LNX01 y RDP hacia DC01 mediante jump01. El proxy alojado en SRV-LNX01 es una vía contemplada en el diseño y no debe confundirse con esos mecanismos ya validados.
 
 La guía para replicar el laboratorio está en el [README principal](../README.md).

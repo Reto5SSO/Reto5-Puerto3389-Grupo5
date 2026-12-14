@@ -145,7 +145,6 @@ Implementado: todo lo descrito arriba. **Mejora pendiente (no implementada):** u
 ├── README.md
 ├── .gitignore
 ├── ENTREGABLES/            # informes, matriz, presentación, guiones (docx, pptx)
-│   └── referencias/
 ├── configs/                # SSH, UFW y Docker (compose, Flask, Dockerfile, Nginx)
 ├── scripts/                # recolectores Linux y Windows (+ complementarios/)
 ├── docs/
