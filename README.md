@@ -158,8 +158,10 @@ Implementado: todo lo descrito arriba. **Mejora pendiente (no implementada):** u
 Documentos oficiales: [`ENTREGABLES/`](ENTREGABLES/) · Evidencias: [`evidencias/`](evidencias/).
 
 ## 👥 Equipo
-Eduardo Lopez
-Kristel Bennett
-Cristofher Medina
+Eduardo Lopez,
+Kristel Bennett,
+Cristofher Medina.
+
+
 **Quantum Wolves** · 
 Grupo 5 · ITSE · Seguridad de Sistemas Operativos.
